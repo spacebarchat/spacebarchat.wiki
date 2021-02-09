@@ -14,3 +14,8 @@ The server should be extensible through bots, just like discord without the need
 The project is open source so everyone can have a look what's going on under the hood and can be maintained and expanded by the community.
 
 Everything is configurable in the server config and everyone can add their own features, so that it is not opinionated.
+
+## Support
+https://discord.gg/ZrnGQP6p3d
+
+if we are finished we'll host our own support server.
