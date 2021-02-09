@@ -1,6 +1,4 @@
 ## Welcome to the Fosscord wiki!
-#### Why the name Fosscord?
-Fosscord is a combination of the abbreviation FOSS (Free Open Source Software) and the name Discord
 
 ## Philosophy
 Fosscord aims to be a full one-on-one clone of Discord, adding more features that can be used as a replacement for the official client and still connect and host private Fosscord server instances.
