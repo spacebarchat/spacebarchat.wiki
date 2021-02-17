@@ -1,7 +1,7 @@
 ## Welcome to the Fosscord wiki!
 
 ## Philosophy
-Fosscord aims to be a full one-on-one clone of Discord, adding more features that can be used as a replacement for the official client and still connect and host private Fosscord server instances.
+Fosscord aims to be a full one-on-one clone of Discord, adding more features that can be used as a replacement for the official client and still connect to discord.com and host private Fosscord server instances.
 
 Fosscord aims to give the best possible user experience, while being backwards compatible to Discord's features and adding new ones/improving old ones.
 
