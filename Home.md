@@ -15,6 +15,10 @@ The project is open source so everyone can have a look what's going on under the
 
 Everything is configurable in the server config and everyone can add their own features, so that it is not opinionated.
 
+### Concept
+<img height="300" src="https://github.com/fosscord/fosscord/blob/main/assets/architecture.png?raw=true" alt="architecture">
+
+
 ## Support
 https://discord.gg/ZrnGQP6p3d
 
