@@ -23,7 +23,7 @@ Everything is configurable in the server config and everyone can add their own f
 
 
 ### Why backwards compatible to Discord?
-- Benefit from the large user base of discord -> to make a better client
+- Benefit from the large user base of discord -> make a better client
 - No disadvantage for the users who use fosscord, so that they can still communicate with all friends who use discord
 - Discord has already built a great and stable protocol _(don't reinvent the wheel)_
 - _(We can still add additional features)_
