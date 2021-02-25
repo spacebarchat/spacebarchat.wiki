@@ -1,5 +1,8 @@
 ## Welcome to the Fosscord wiki!
 
+### Why the name Fosscord?
+Fosscord is a combination of the abbreviation FOSS (Free Open Source Software) and the name Discord
+
 ## Philosophy
 Fosscord aims to be a full one-on-one clone of Discord, adding more features that can be used as a replacement for the official client and still connect to discord.com and host private Fosscord server instances.
 
@@ -18,6 +21,12 @@ Everything is configurable in the server config and everyone can add their own f
 ### Concept
 <img  src="https://github.com/fosscord/fosscord/blob/main/assets/architecture.png?raw=true" alt="architecture">
 
+
+### Why backwards compatible to Discord?
+- Benefit from the large user base of discord
+- No disadvantage for the users who use fosscord, that you can still communicate with all friends who use discord
+- Discord has already built a great and stable protocol _(don't reinvent the wheel)_
+- _(We can still add additional features)_
 
 ## Support
 https://discord.gg/ZrnGQP6p3d
