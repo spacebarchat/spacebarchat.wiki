@@ -25,4 +25,5 @@ Fosscord consists of many repositories, which together make up the client and th
 - https://github.com/fosscord/react-native-withcss
 - https://github.com/fosscord/css-mediaquery
 
-
+### Setup
+Follow the [setup script](https://github.com/fosscord/fosscord/tree/master/scripts/setup).
