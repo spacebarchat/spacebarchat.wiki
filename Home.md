@@ -19,7 +19,7 @@ The project is open source so everyone can have a look what's going on under the
 Everything is configurable in the server config and everyone can add their own features, so that it is not opinionated.
 
 ### Concept
-<img  src="https://github.com/fosscord/fosscord/blob/main/assets/architecture.png?raw=true" alt="architecture">
+<img src="https://github.com/fosscord/fosscord/blob/master/assets/architecture.png?raw=true" alt="architecture">
 
 
 ### Why backwards compatible to Discord?
