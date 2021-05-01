@@ -4,7 +4,10 @@ Please read the [concept page](Home/) first
 ### Naming convention
 The issue name must have the main label as a prefix in brackets: e.g. ``[Feature] Test`` or ``[Bug] Test``.
 
-The first letter of the prefix and the title must be uppercase
+The first letter of the prefix and the title must be uppercase.
+
+You are not allowed to use CAPS.
+
 
 ## Project structure
 Fosscord consists of many repositories, which together make up the client and the server:
