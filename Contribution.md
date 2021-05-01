@@ -1,4 +1,4 @@
-Please read the [concept page](/Home) first
+Please read the [concept page](Home/) first
 
 ## Issues
 ### Naming convention
