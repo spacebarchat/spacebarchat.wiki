@@ -1,3 +1,5 @@
+Please read the [concept page](/Home) first
+
 ## Issues
 ### Naming convention
 The issue name must have the main label as a prefix in brackets: e.g. ``[Feature] Test`` or ``[Bug] Test``.
