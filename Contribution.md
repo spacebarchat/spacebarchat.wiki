@@ -31,6 +31,7 @@ Fosscord consists of many repositories, which together make up the client and th
 - https://github.com/fosscord/css-mediaquery
 
 ### Setup
-To setup all repositories use this [setup script](https://github.com/fosscord/fosscord/tree/master/scripts/setup).
-
-If you only want to work on a specific repository follow their setup guide.
+To setup all repositories clone this repo with submodules enabled:
+```
+git clone --recurse-submodules -j8 https://github.com/DiegoMagdaleno/fosscord.git
+```
