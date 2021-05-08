@@ -3,8 +3,6 @@
 ### Why the name Fosscord?
 Fosscord is a combination of the abbreviation FOSS (**F**ree* **O**pen **S**ource **S**oftware) and the name Dis**cord**
 
-_*Free (libre) Many repositories (including the client) are licensed under the AGPL V.3 license only the server underlies the Creative Commons NonCommercial license_
-
 ## Philosophy
 Fosscord aims to be a full one-on-one clone of Discord, adding more features that can be used as a replacement for the official client and still connect to discord.com and host private Fosscord server instances.
 
